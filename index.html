@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Browser extensions manager UI</title>
+  </head>
+
+  <body>
+    <header class="header container">
+      <img
+        src="/assets/images/logo-dark.svg"
+        alt="Extensions Logo"
+        width="179"
+        height="41"
+        class="header__logo"
+      />
+      <button type="button" class="header__theme-togggle">
+        <img src="/assets/images/icon-sun.svg" id="theme-toggle__icon" alt width="22" height="22" />
+      </button>
+    </header>
+    <main>
+      <section class="extensions container">
+        <div class="extensions__toolbar">
+          <h1 class="extensions__title">Extensions List</h1>
+          <div class="extensions__filters">
+            <button
+              type="button"
+              class="extensions__filter active-filter"
+              data-filter="all"
+            >
+              All
+            </button>
+            <button
+              type="button"
+              class="extensions__filter"
+              data-filter="active"
+            >
+              Active
+            </button>
+            <button
+              type="button"
+              class="extensions__filter"
+              data-filter="inactive"
+            >
+              Inactive
+            </button>
+          </div>
+        </div>
+        <div class="extensions__grid"></div>
+      </section>
+    </main>
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
